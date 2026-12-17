@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Gino Piersigilli — Backend &amp; Full-Stack Engineer, Cybersecurity, Founder at Nodaven">
+  <defs>
+    <!-- Base light surface matching GitHub Light -->
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+
+    <!-- Subtle emerald & indigo ambient tints -->
+    <radialGradient id="glow-emerald-light" cx="84%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-indigo-light" cx="18%" cy="92%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent hairline gradient -->
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle dot grid pattern -->
+    <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="url(#bg-light)" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="278" rx="15" fill="url(#dot-grid-light)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="15" fill="url(#glow-emerald-light)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="15" fill="url(#glow-indigo-light)"/>
+
+  <!-- Subtle top accent line -->
+  <rect x="64" y="1" width="420" height="2" rx="1" fill="url(#accent-line-light)"/>
+
+  <!-- Eyebrow label -->
+  <circle cx="70" cy="60" r="4" fill="#059669"/>
+  <circle cx="70" cy="60" r="8" fill="#059669" fill-opacity="0.16"/>
+  <text x="86" y="64" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">BACKEND SYSTEMS  ·  CYBERSECURITY  ·  NODAVEN</text>
+
+  <!-- Main Name -->
+  <text x="64" y="132" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.2">Gino Piersigilli</text>
+
+  <!-- Tagline -->
+  <text x="64" y="172" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Architecting resilient backends, secure-by-design systems, and custom software.</text>
+
+  <!-- Metadata pills -->
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">
+    <!-- Pill 1 -->
+    <rect x="64" y="204" width="160" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="144" y="223" text-anchor="middle" fill="#0F172A">Founder @ Nodaven</text>
+
+    <!-- Pill 2 -->
+    <rect x="234" y="204" width="194" height="30" rx="6" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+    <text x="331" y="223" text-anchor="middle" fill="#047857">AppSec &amp; Security Focus</text>
+
+    <!-- Pill 3 -->
+    <rect x="438" y="204" width="234" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="555" y="223" text-anchor="middle" fill="#334155">UTN FRC · Systems Analyst '27</text>
+  </g>
+
+  <!-- Right-side minimalist terminal card -->
+  <g transform="translate(788, 38)">
+    <rect x="0" y="0" width="356" height="204" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <!-- Terminal header bar -->
+    <path d="M 1 12 Q 1 1 12 1 L 344 1 Q 355 1 355 12 L 355 34 L 1 34 Z" fill="#F8FAFC"/>
+    <line x1="1" y1="34" x2="355" y2="34" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="18" cy="17.5" r="4" fill="#CBD5E1"/>
+    <circle cx="32" cy="17.5" r="4" fill="#CBD5E1"/>
+    <circle cx="46" cy="17.5" r="4" fill="#10B981"/>
+    <text x="340" y="21" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">profile.sh</text>
+
+    <!-- Terminal body -->
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <text x="18" y="58" fill="#059669">$</text>
+      <text x="31" y="58" fill="#0F172A" font-weight="600">whoami --profile</text>
+
+      <text x="18" y="86" fill="#64748B">role</text>
+      <text x="98" y="86" fill="#1E293B">Backend &amp; Full-Stack Eng.</text>
+
+      <text x="18" y="109" fill="#64748B">studio</text>
+      <text x="98" y="109" fill="#047857" font-weight="600">Nodaven (Founder)</text>
+
+      <text x="18" y="132" fill="#64748B">security</text>
+      <text x="98" y="132" fill="#1E293B">AppSec · OIDC · Hardening</text>
+
+      <text x="18" y="155" fill="#64748B">stack</text>
+      <text x="98" y="155" fill="#1E293B">Java · Node · React · Python</text>
+
+      <text x="18" y="178" fill="#64748B">base</text>
+      <text x="98" y="178" fill="#475569">Córdoba, Argentina</text>
+    </g>
+  </g>
+</svg>
